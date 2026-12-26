@@ -1,0 +1,7 @@
+{
+  "name": "english-tutor",
+  "version": "1.1.0",
+  "description": "A personal English tutor that adapts to your CEFR level (A1-C2): vocabulary flashcards with spaced repetition, translation, role play, lesson review, reading and a level check. Your progress is saved in the English Tutor web app.",
+  "author": { "name": "rossanode" },
+  "keywords": ["english", "language learning", "tutor", "flashcards", "cefr"]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "english-tutor",
+  "owner": {
+    "name": "rossanode"
+  },
+  "description": "English Tutor: a personal English tutor for Claude, with progress saved in the English Tutor web app.",
+  "plugins": [
+    {
+      "name": "english-tutor",
+      "source": "./plugin",
+      "description": "A personal English tutor matched to your level, with progress saved in the English Tutor web app."
+    }
+  ]
+}
